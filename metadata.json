@@ -1,0 +1,5 @@
+{
+  "name": "MovieMind",
+  "description": "A cinematic guessing game where players identify famous movies from plot summaries and production facts.",
+  "requestFramePermissions": []
+}
